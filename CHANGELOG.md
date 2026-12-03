@@ -1,3 +1,7 @@
+## 4.1.2
+
+* Example uses `material_ui` instead of the deprecated `package:flutter/material.dart`
+
 ## 4.1.1
 
 * Refresh the README badge row
