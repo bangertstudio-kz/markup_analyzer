@@ -1,3 +1,7 @@
+## 4.1.3
+
+* Repository moved to https://github.com/bangertstudio-kz/markup_analyzer
+
 ## 4.1.2
 
 * Example uses `material_ui` instead of the deprecated `package:flutter/material.dart`

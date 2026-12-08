@@ -13,26 +13,26 @@
   <a href="https://pub.dev/packages/markup_analyzer">
     <img src="https://img.shields.io/pub/dm/markup_analyzer?style=flat&color=blue&logo=dart&label=Downloads" alt="Pub Monthly Downloads" />
   </a>
-  <a href="https://github.com/AlexHCJP/markup_analyzer">
-    <img src="https://img.shields.io/github/stars/AlexHCJP/markup_analyzer?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
+  <a href="https://github.com/bangertstudio-kz/markup_analyzer">
+    <img src="https://img.shields.io/github/stars/bangertstudio-kz/markup_analyzer?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
   </a>
-  <a href="https://github.com/AlexHCJP/markup_analyzer">
-    <img src="https://img.shields.io/github/forks/AlexHCJP/markup_analyzer?color=orange&label=Forks&logo=github" alt="Forks on Github" />
+  <a href="https://github.com/bangertstudio-kz/markup_analyzer">
+    <img src="https://img.shields.io/github/forks/bangertstudio-kz/markup_analyzer?color=orange&label=Forks&logo=github" alt="Forks on Github" />
   </a>
-  <a href="https://github.com/AlexHCJP/markup_analyzer/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/AlexHCJP/markup_analyzer?style=flat&logo=github&colorB=yellow&label=Contributors" alt="Contributors" />
+  <a href="https://github.com/bangertstudio-kz/markup_analyzer/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/bangertstudio-kz/markup_analyzer?style=flat&logo=github&colorB=yellow&label=Contributors" alt="Contributors" />
   </a>
-  <a href="https://github.com/AlexHCJP/markup_analyzer/issues">
-    <img src="https://img.shields.io/github/issues/AlexHCJP/markup_analyzer?label=Issues&logo=github&color=purple" alt="Issues" />
+  <a href="https://github.com/bangertstudio-kz/markup_analyzer/issues">
+    <img src="https://img.shields.io/github/issues/bangertstudio-kz/markup_analyzer?label=Issues&logo=github&color=purple" alt="Issues" />
   </a>
-  <a href="https://github.com/AlexHCJP/markup_analyzer/actions/workflows/checkout.yml">
-    <img src="https://github.com/AlexHCJP/markup_analyzer/actions/workflows/checkout.yml/badge.svg" alt="Build Status" />
+  <a href="https://github.com/bangertstudio-kz/markup_analyzer/actions/workflows/checkout.yml">
+    <img src="https://github.com/bangertstudio-kz/markup_analyzer/actions/workflows/checkout.yml/badge.svg" alt="Build Status" />
   </a>
-  <a href="https://github.com/AlexHCJP/markup_analyzer">
-    <img src="https://img.shields.io/github/languages/code-size/AlexHCJP/markup_analyzer?logo=github&color=blue&label=Size" alt="Code size" />
+  <a href="https://github.com/bangertstudio-kz/markup_analyzer">
+    <img src="https://img.shields.io/github/languages/code-size/bangertstudio-kz/markup_analyzer?logo=github&color=blue&label=Size" alt="Code size" />
   </a>
-  <a href="https://github.com/AlexHCJP/markup_analyzer/blob/HEAD/LICENSE">
-    <img src="https://img.shields.io/github/license/AlexHCJP/markup_analyzer?label=License&color=red&logo=Leanpub" alt="License" />
+  <a href="https://github.com/bangertstudio-kz/markup_analyzer/blob/HEAD/LICENSE">
+    <img src="https://img.shields.io/github/license/bangertstudio-kz/markup_analyzer?label=License&color=red&logo=Leanpub" alt="License" />
   </a>
   <a href="https://pub.dev/packages/markup_analyzer">
     <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-blue.svg?logo=flutter" alt="Platform" />
@@ -92,7 +92,7 @@ plugins:
   # From git.
   markup_analyzer:
     git:
-      url: https://github.com/AlexHCJP/markup_analyzer.git
+      url: https://github.com/bangertstudio-kz/markup_analyzer.git
       ref: main
 
   # From a local checkout.
